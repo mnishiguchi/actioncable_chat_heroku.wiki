@@ -45,4 +45,7 @@ Server        Server
 
 ## References
 - [RailsConf 2016 - ActionCable for Not-Another-Chat-App-Please](https://youtu.be/IeYGfM32Iqs) by Jesse Wolgamott
-
+- [How to Deploy ActionCable and Rails 5 To Production](https://gorails.com/episodes/deploy-actioncable-and-rails-5) by GoRails
+  + [demo app](http://actioncable-gorails.herokuapp.com/)
+- [Real-Time Rails: Implementing WebSockets in Rails 5 with Action Cable](https://blog.heroku.com/real_time_rails_implementing_websockets_in_rails_5_with_action_cable) by Heroku
+  + [demo app](https://github.com/SophieDeBenedetto/action-cable-example)
