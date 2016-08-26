@@ -1,4 +1,3 @@
-## ActionCable
 
 - Message go from client to server (not p2p)
 - Message can be:
